@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Challenge Generator</title>
+  <style>
+    body { font-family: "Arial", sans-serif; background-color: #fdf6ec; margin:0; padding:0; text-align:center; }
+    header { background-color: #b8860b; padding:20px; border-bottom:3px solid #d4af37; }
+    header h1 { margin:0; font-size:28px; color:white; }
+    nav { background-color: #d4af37; padding:10px 0; }
+    nav a { margin:0 15px; color:white; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#4b3832; }
+    .content { padding:30px; }
+    .content h2 { color: #b8860b; font-size:24px; margin-bottom:15px; }
+    .content p { font-size:18px; color:#333; margin-bottom:20px; }
+    ol, ul { text-align:left; max-width:600px; margin:0 auto 20px auto; font-size:18px; color:#4b3832; }
+    .button { display:inline-block; background-color:#b8860b; color:white; padding:12px 25px; border-radius:8px; text-decoration:none; font-size:18px; transition:0.3s; }
+    .button:hover { background-color:#4b3832; }
+    img { max-width:80%; height:auto; margin:20px auto; border-radius:12px; box-shadow:0px 4px 10px rgba(0,0,0,0.2); }
+  </style>
+  <script>
+    function getRandomChallenge() {
+      const challenges = [
+        "Draw a small picture for 10 minutes",
+        "Take a 15-minute walk outside",
+        "Write 3 things you are grateful for today",
+        "Do a small 5-minute exercise",
+        "Take a photo of something you like today"
+      ];
+      const randomIndex = Math.floor(Math.random() * challenges.length);
+      document.getElementById("challengeOutput").innerText = challenges[randomIndex];
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Daily Challenge Generator</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="challenges.html">Challenges</a>
+    <a href="tips.html">Tips</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="content">
+    <h2>Welcome to Your Daily Fun!</h2>
+    <p>Discover a new challenge every day to boost your creativity, activity, and positivity. Whether you enjoy drawing, walking, writing, or photography, there's always a new task to make your day exciting. Get inspired and track your progress with our simple interactive tools.</p>
+
+    <button onclick="getRandomChallenge()">Get Today's Challenge</button>
+    <p id="challengeOutput" style="font-weight:bold; margin-top:15px;"></p>
+
+    <!-- Working images from the Internet -->
+    <img src="https://images.unsplash.com/photo-1518806118471-f28b20a1d79d?auto=format&fit=crop&w=600&q=80" alt="Fun Challenge">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Daily Activity">
+
+    <p>Start completing daily challenges and feel the satisfaction of personal growth and creativity. Share your completed challenges with friends and see how small fun activities can improve your day!</p>
+    <a href="challenges.html" class="button">View All Challenges</a>
+  </div>
+</body>
+</html>
+
+
+
+
